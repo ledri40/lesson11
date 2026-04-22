@@ -1,0 +1,86 @@
+/* p{
+   margin-top: 100px;
+   margin-bottom: 100px;
+   margin-right: 150px;
+   margin-left: 80px;
+} */
+
+ /* top, right,bottom,left */
+ /* p{
+    margin: 100px 150px 100px 80px;
+ } */
+
+ /* p{
+    margin: 300px;
+ } */
+
+/* p{
+    margin: 25px 50px 70px;
+} */
+
+/* div{
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+} */
+
+/* div{
+    padding: 50px 30px 50px 80px;
+} */
+
+/* div{
+    height: 200px;
+    width: 50%;
+    background-color: blue;
+} */
+
+/* img{
+    max-width: 700px;
+    width: 100%;
+} */
+
+/* div{
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 50px;
+} */
+
+/* p{
+    color: aqua;
+} */
+
+/* p{
+    color: rgb(255, 0, 0);
+} */
+
+/* p{
+    color: #dff;
+} */
+
+/* body{
+    background-color: aquamarine;
+} */
+
+/* body{
+    background-color: rgb(34, 67, 89);
+} */
+
+/* body{
+    background-color: #dff;
+} */
+
+/* body{
+    background: url(../4k-tech-twtykjtj0sv4hi62.jpg);
+    background-size: cover;
+} */
+
+p{
+    color: red;
+    font-size: 20px;
+    border-width: 30px;
+    border-style: solid;
+    border-color: blueviolet;
+
+}
